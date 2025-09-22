@@ -2,7 +2,7 @@ Restaurant Order Project
 
 A full-stack restaurant order management project using Laravel for the backend and React for the frontend.
 
-Prerequisites: Before running the project, make sure you have Git, Node.js & npm, PHP (>=8.1), Composer, MySQL, and Laravel installed.
+Prerequisites: Before running the project, make sure you have Git, Node.js & npm, PHP (>=8.1), Composer, Xampp , MySQL and Laravel installed.
 
 Setup Instructions: First, clone the repository:
 
