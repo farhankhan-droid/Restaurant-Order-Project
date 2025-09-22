@@ -5,6 +5,9 @@ A full-stack restaurant order management project using Laravel for the backend a
 Prerequisites: Before running the project, make sure you have Git, Node.js & npm, PHP (>=8.1), Composer, MySQL, and Laravel installed.
 
 Setup Instructions: First, clone the repository:
+
+Go to C drive and make a folder name as Restaurant Project. inside that,
+
 git clone https://github.com/farhankhan-droid/Restaurant-Order-Project.git and navigate into it.
 
 In the server folder, add a .env file (copy from C:\Restaurant Project\Restaurant-Order-Project\env), then run composer install to install dependencies. Run migrations using php artisan migrate (if it asks "Laravel does not exist on the mysql connection type, type yes). For a fresh start, you can run php artisan migrate:fresh.
